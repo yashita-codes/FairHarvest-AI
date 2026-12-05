@@ -1,0 +1,6 @@
+{
+  "name": "FairHarvest AI",
+  "description": "AI-powered agricultural market intelligence platform helping rice and crop farmers in Bihar compare mandi prices, calculate net earnings after transport and fees, and check verified MSP benchmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
